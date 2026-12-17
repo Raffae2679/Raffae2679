@@ -1,8 +1,6 @@
 # Raffael Morais
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/profile-header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/profile-header-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg">
   <img src="./assets/profile-header.svg" alt="Software que conecta código e operação. Backend, dados e infraestrutura." width="100%">
 </picture>
