@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="254" viewBox="0 0 900 254" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Software que conecta código e operação</title>
+  <desc id="description">Backend, dados e infraestrutura convergem para aplicações em uso. Identidade de Raffael Morais.</desc>
+  <rect x=".5" y=".5" width="899" height="253" rx="12" fill="#0D1117" stroke="#30363D"/>
+  <path d="M32 41H70" stroke="#79C0FF" stroke-width="3"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="32" y="89" fill="#E6EDF3" font-size="36" font-weight="650" letter-spacing="-1.25">Software que conecta</text>
+    <text x="32" y="134" fill="#E6EDF3" font-size="36" font-weight="650" letter-spacing="-1.25">código e operação.</text>
+    <text x="32" y="193" fill="#9198A1" font-size="17">Da API à infraestrutura que a sustenta.</text>
+    <text x="32" y="218" fill="#9198A1" font-size="17">Da pesquisa ao problema de quem usa.</text>
+    <text x="554" y="55" fill="#9198A1" font-size="14">Backend</text>
+    <text x="554" y="133" fill="#9198A1" font-size="14">Dados</text>
+    <text x="554" y="211" fill="#9198A1" font-size="14">Infraestrutura</text>
+    <text x="756" y="126" fill="#E6EDF3" font-size="18" font-weight="600">Uso real</text>
+    <text x="756" y="148" fill="#9198A1" font-size="12">O ponto de encontro</text>
+  </g>
+  <path d="M555 70H677V128H726M555 148H650V128H677M555 226H677V128" stroke="#30363D" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M677 128H726" stroke="#56D4BC" stroke-width="2"/>
+  <circle cx="555" cy="70" r="4" fill="#79C0FF"/>
+  <circle cx="555" cy="148" r="4" fill="#79C0FF"/>
+  <circle cx="555" cy="226" r="4" fill="#79C0FF"/>
+  <circle cx="736" cy="128" r="9" fill="#0D1117" stroke="#56D4BC" stroke-width="2"/>
+  <circle cx="736" cy="128" r="3" fill="#56D4BC"/>
+</svg>
